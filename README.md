@@ -7,4 +7,4 @@ Course projects built on the UC Berkeley Pacman AI projects (http://ai.berkeley.
 - `Project 3/reinforcement`: value iteration and Q-learning
 - `HW4`: classification on the Cleveland heart disease data
 
-The Pacman projects were made at UC Berkeley by John DeNero, Dan Klein and others. Their license asks students not to publish solutions, which is why this repo is private.
+The Pacman projects were made at UC Berkeley by John DeNero, Dan Klein and others (http://ai.berkeley.edu).
